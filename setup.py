@@ -7,8 +7,8 @@ setup(
     version = "2.1",
     author = "graylagx2",
     author_email = "graylagx2@gmail.com",
-    contibutor = "Atul"
-    contibutor_Repo = "https://github.com/Atuls-git/"
+    contibutor = "Atul",
+    contibutor_Repo = "https://github.com/Atuls-git/",
     description = ("Payload obfuscation and icon injection"),
     url = "https://github.com/graylagx2/ApkBleach",
     packages=['apkbleach', 'apkbleach'],
